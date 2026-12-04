@@ -11,5 +11,3 @@ Steps:
 
 1. Put the disc image in the rom folder, for example rom/Alice in Wonderland (Netherlands).bin and its .cue.
 
-
-Packaging and installing
