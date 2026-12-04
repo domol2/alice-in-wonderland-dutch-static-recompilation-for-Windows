@@ -17,3 +17,7 @@ Steps:
 
 1. Put the disc image in the rom folder, for example rom/Alice in Wonderland (Netherlands).bin and its .cue.
 
+
+
+The videos aren't smooth that for the moment the problem wat i found.
+
